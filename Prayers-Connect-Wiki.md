@@ -1,7 +1,7 @@
 As-salamu Alaykum!
 Welcome to Prayers Connect WiKi
 
-[[_TOC_]]
+__TOC__
  
 ## HOME
 
